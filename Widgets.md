@@ -77,7 +77,7 @@ Tela Inicial (Home)
 ---
 ![image](https://github.com/user-attachments/assets/94ae34f9-a1d6-4736-b3c3-c18fe686d3b8)
 
-### 📚 **Tela de Categorias**
+Tela de Categorias**
 
 1. **Scaffold**
    - Estrutura da tela.
@@ -102,7 +102,7 @@ Tela Inicial (Home)
 ---
 ![image](https://github.com/user-attachments/assets/71b25022-d91e-4d4f-8501-891e6c9cc09d)
 
-### 🏆 **Tela de Ranking Semanal**
+Tela de Ranking Semanal**
 
 1. **Scaffold**
    - Estrutura da tela.
