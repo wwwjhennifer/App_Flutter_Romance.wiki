@@ -1,17 +1,16 @@
-## 📝 **Documentação: Widgets do Flutter Utilizados no Protótipo do Aplicativo "Birds in Love"**
+Documentação: Widgets do Flutter Utilizados no Protótipo do Aplicativo "Birds in Love"
 
 Os Widgets estão organizados por tela, com seus nomes oficiais do Flutter, função na interface e principais parâmetros.
 
----
 ![image](https://github.com/user-attachments/assets/a3e383d3-6abc-4bce-830e-37d0988b7dab)
 
-### 🏠 **Tela Inicial (Home)**
+Tela Inicial (Home)
 
-1. **Scaffold**
+1. Scaffold
    - Estrutura principal da tela (AppBar, Body, BottomNavigationBar).
    - `appBar`, `body`, `bottomNavigationBar`, `backgroundColor`
 
-2. **AppBar**
+2. AppBar
    - Exibe logotipo e ícones de menu/favoritos.
    - `title`, `actions`, `backgroundColor`, `elevation`
 
