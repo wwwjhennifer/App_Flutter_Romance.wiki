@@ -48,7 +48,7 @@ Tela Inicial (Home)
 ![image](https://github.com/user-attachments/assets/e8c3666a-c938-4c03-8241-eb0886021a5c)
 
 
-### 🎝️ **Tela de Detalhes do Filme**
+Tela de Detalhes do Filme**
 
 1. **Scaffold**
    - Estrutura da tela.
