@@ -1,4 +1,4 @@
-Documentação: Widgets do Flutter Utilizados no Protótipo do Aplicativo "Birds in Love"
+Documentação: Widgets do Flutter Utilizados no Protótipo do Aplicativo Birds in Love
 
 Os Widgets estão organizados por tela, com seus nomes oficiais do Flutter, função na interface e principais parâmetros.
 
@@ -48,7 +48,7 @@ Tela Inicial (Home)
 ![image](https://github.com/user-attachments/assets/e8c3666a-c938-4c03-8241-eb0886021a5c)
 
 
-Tela de Detalhes do Filme**
+Tela de Detalhes do Filme
 
 1. **Scaffold**
    - Estrutura da tela.
@@ -77,7 +77,7 @@ Tela de Detalhes do Filme**
 ---
 ![image](https://github.com/user-attachments/assets/94ae34f9-a1d6-4736-b3c3-c18fe686d3b8)
 
-Tela de Categorias**
+Tela de Categorias
 
 1. **Scaffold**
    - Estrutura da tela.
@@ -102,7 +102,7 @@ Tela de Categorias**
 ---
 ![image](https://github.com/user-attachments/assets/71b25022-d91e-4d4f-8501-891e6c9cc09d)
 
-Tela de Ranking Semanal**
+Tela de Ranking Semanal
 
 1. **Scaffold**
    - Estrutura da tela.
