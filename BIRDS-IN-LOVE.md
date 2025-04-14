@@ -35,19 +35,19 @@
 O usuário escolhe entre categorias únicas, como:</p>
 <ul>
 <li>
-<p>"Quero um filme quente" 🔥</p>
+<p>"Quero um filme quente" </p>
 </li>
 <li>
-<p>"Estou no mood meloso" 💌</p>
+<p>"Estou no mood meloso" </p>
 </li>
 <li>
-<p>"Me faz rir e amar" 😂❤️</p>
+<p>"Me faz rir e amar" </p>
 </li>
 <li>
-<p>"Preciso chorar com um fim triste" 😭</p>
+<p>"Preciso chorar com um fim triste" </p>
 </li>
 <li>
-<p>"Paixões proibidas" 🚫💘</p>
+<p>"Paixões proibidas" </p>
 </li>
 <li>
 <p>Entre outras...</p>
